@@ -1,0 +1,55 @@
+@import "tailwindcss";
+/* Dot Loader Button */
+@keyframes dot {
+  0%,
+  20% {
+    opacity: 0;
+  }
+  30%,
+  80% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+.animate-dot1 {
+  animation: dot 1.4s infinite;
+}
+.animate-dot2 {
+  animation: dot 1.4s infinite 0.2s;
+}
+.animate-dot3 {
+  animation: dot 1.4s infinite 0.4s;
+}
+/* Progress Bar Button */
+@keyframes progress {
+  0% {
+    left: -100%;
+    width: 100%;
+  }
+  50% {
+    left: 0%;
+    width: 100%;
+  }
+  100% {
+    left: 100%;
+    width: 100%;
+  }
+}
+
+/* SlidingTextButton */
+@keyframes slide {
+  0% {
+    transform: translateX(-100%);
+  }
+  50% {
+    transform: translateX(100%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+.animate-slide {
+  animation: slide 1.5s ease-in-out infinite;
+}
